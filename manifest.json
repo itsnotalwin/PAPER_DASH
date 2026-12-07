@@ -1,0 +1,19 @@
+{
+  "name": "Paper Dash",
+  "short_name": "Paper Dash",
+  "description": "A one-thumb auto-runner on folded paper. Tap to jump, hold to keep jumping.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f4ecd9",
+  "theme_color": "#f4ecd9",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
